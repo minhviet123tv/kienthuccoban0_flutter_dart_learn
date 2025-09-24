@@ -1,0 +1,11 @@
+//Lớp làm cha (Persion)
+
+class Person{
+  int age = 0;
+
+  Person(this.age);
+
+  void logAge(){
+    print("my age from Persion class");
+  }
+}
